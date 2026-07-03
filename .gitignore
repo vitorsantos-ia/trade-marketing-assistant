@@ -1,0 +1,32 @@
+# ─────────────────────────────────────────────────────────────
+# DADOS — nunca versionar (ficam só na máquina / no seu OneDrive)
+# ─────────────────────────────────────────────────────────────
+
+# Planilhas preenchidas (geradas por scripts/setup.py)
+*.xlsx
+
+# Base de empreendimentos e histórico com dados reais (os modelos .example ficam versionados)
+Wiki/empreendimentos.md
+Wiki/historico.md
+
+# Bancos de dados de arquivos: mantém só o README de cada pasta
+Wiki/Orçamentos/*
+!Wiki/Orçamentos/README.md
+Wiki/Propostas/*
+!Wiki/Propostas/README.md
+Wiki/Ações/*
+!Wiki/Ações/README.md
+Wiki/Peças/*
+!Wiki/Peças/README.md
+
+# ─────────────────────────────────────────────────────────────
+# Locks, temporários e mídia
+# ─────────────────────────────────────────────────────────────
+~$*
+*.mp4
+*.mov
+Thumbs.db
+.DS_Store
+desktop.ini
+__pycache__/
+*.pyc
