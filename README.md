@@ -36,6 +36,39 @@ Ele é operado **por conversa**: você relata o que aconteceu em linguagem natur
 3. **Crie sua base de empreendimentos:** copie `Wiki/empreendimentos.example.md` para `Wiki/empreendimentos.md` e preencha com os seus.
 4. **Abra o Claude Code** na pasta e comece a conversar.
 
+## Como usar
+
+Depois de instalado, **todo o uso é por conversa** no Claude Code. Você não abre planilha para editar — você conta ao agente o que aconteceu, em linguagem natural, e ele registra por você (sempre confirmando antes de gravar).
+
+O fluxo é sempre o mesmo:
+1. Você relata um fato ou faz um pedido.
+2. O agente lê o arquivo certo e confirma o que entendeu.
+3. Ele grava e te diz o que mudou.
+
+Exemplos reais do dia a dia:
+
+**Materiais**
+> "O corretor João, do gerente José, retirou 500 panfletos do Residencial Aurora"
+> "Reserva 2 windbanners e 1 tenda pro Brand Day do dia 12/07"
+> "Tenho tenda livre pro dia 20?"
+
+**Fornecedores e orçamentos**
+> "Preciso de 500 panfletos na Cidade X, quem chamo?"
+> "Salvei o orçamento da gráfica na pasta" — o agente lê o PDF e registra na planilha
+> "Como evoluiu o preço do panfleto da Gráfica X ao longo do tempo?"
+
+**Ações**
+> "Gera a ordem de serviço do Brand Day de sábado no Supermercado Central"
+> "O Brand Day do dia 12 rendeu 18 leads e custou R$ 950"
+> "Qual tipo de ação teve o melhor custo por lead esse ano?"
+
+**Patrocínios e relacionamento**
+> "Chegou uma proposta de patrocínio da corrida da cidade, avalia pra mim"
+> "Quais empreendimentos estão vencidos de relacionamento?"
+> "Faz o convite de visita à obra do Residencial Aurora pro dia 20"
+
+A primeira carga de dados (inventário inicial, lista de fornecedores) pode ser feita de uma vez; a partir daí, **tudo é atualização por conversa** — sem ninguém editar planilha na mão.
+
 ## Personalização
 
 - Em `CLAUDE.md`, troque `[Empresa]` pelo nome da sua incorporadora e ajuste o contexto.
